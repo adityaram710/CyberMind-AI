@@ -1,0 +1,20 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Large files - rebuilt by the scripts
+models/
+vectordb/
+
+# Private documents
+dataset/
+
+# Gradio temporary files
+.gradio/
+
+# Secrets
+.env
+
+# Private system prompt
+config/system_prompt.txt
