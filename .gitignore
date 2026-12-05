@@ -18,3 +18,6 @@ dataset/
 
 # Private system prompt
 config/system_prompt.txt
+
+# Security test reports
+outputs/
